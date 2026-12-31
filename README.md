@@ -1,2 +1,0 @@
-# ShadowClient-Mobile
-ShadowClient Mobile
